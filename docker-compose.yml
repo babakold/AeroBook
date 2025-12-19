@@ -1,0 +1,21 @@
+services:
+  flightdb:
+    image: mcr.microsoft.com/mssql/server
+
+  bookingmongodb:
+    image: mongo
+
+  bookingdb:
+    image: mcr.microsoft.com/mssql/server
+
+  paymentdb:
+    image: mcr.microsoft.com/mssql/server
+
+  messagebroker:
+    image: rabbitmq:management
+
+  flightservice.api:
+    image: ${DOCKER_REGISTRY-}flightserviceapi
+    build:
+      context: .
+      dockerfile: src/Services/FlightService/FlightService.API/Dockerfile

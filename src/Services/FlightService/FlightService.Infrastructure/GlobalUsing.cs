@@ -1,0 +1,10 @@
+﻿global using FlightService.Domain.Entities;
+global using Microsoft.EntityFrameworkCore;
+global using FlightService.Application.Interfaces;
+global using FlightService.Infrastructure.Data;
+global using FlightService.Infrastructure.Persistence.Repositories;
+global using BuildingBlocks.Contracts.Flights;
+global using FlightService.Application.Features.Flights.SearchFlights;
+global using FlightService.Application.Interfaces.External;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using FlightService.Application.Contracts.External;
